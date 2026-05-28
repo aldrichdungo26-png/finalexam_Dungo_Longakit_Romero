@@ -26,11 +26,11 @@
                                         <tr>
                                             <th>ID</th>
                                             <th>First Name</th>
-                                            <th>Last Name</th>
                                             <th>Middle Name</th>
+                                            <th>Last Name</th>
                                             <th>Address</th>
                                             <th>Date of Birth</th>
-                                            <th>Action</th>
+                                            <th>Contact No</th>
                                         </tr>
                                     </thead>
                                     <tbody  >
