@@ -27,7 +27,7 @@
 </div>
 <!-- /.login-box -->
 
-
+    
 <!-- Bootstrap 4 -->
 <script src="{{ asset('js/bootstrap.bundle.min.js') }}"></script>
 <!-- AdminLTE App -->
