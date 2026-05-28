@@ -15,7 +15,7 @@
                 <a href="{{ route('home') }}" class="nav-link">
                     <i class="nav-icon fas fa-th"></i>
                     <p>
-                        {{ __('Dashboard') }}
+                        {{ ('Dashboard') }}
                     </p>
                 </a>
             </li>
@@ -24,7 +24,7 @@
                 <a href="{{ route('users.index') }}" class="nav-link">
                     <i class="nav-icon fas fa-users"></i>
                     <p>
-                        {{ __('Users') }}
+                        {{ ('Users') }}
                     </p>
                 </a>
             </li>
@@ -33,7 +33,7 @@
                 <a href="{{ route('employee.index') }}" class="nav-link">
                     <i class="nav-icon far fa-address-card"></i>
                     <p>
-                        {{ __('Employee Management') }}
+                        {{ ('Employee Management') }}
                     </p>
                 </a>
             </li>
@@ -42,7 +42,7 @@
                 <a href="{{ route('about') }}" class="nav-link">
                     <i class="nav-icon far fa-address-card"></i>
                     <p>
-                        {{ __('About us') }}
+                        {{ ('About us') }}
                     </p>
                 </a>
             </li>

@@ -10,7 +10,8 @@ class employeecontroller extends Controller
 {
     public function index()
     {   
-        return view ('employee.index');
+        $employee = employee::all();
+        return view('employee.index', compact('employee'));
     }
 
 
