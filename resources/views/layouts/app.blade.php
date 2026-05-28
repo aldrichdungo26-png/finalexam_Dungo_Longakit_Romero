@@ -62,12 +62,12 @@
             <span class="brand-text font-weight-light">AdminLTE 3</span>
         </a>
 
-        @include('layouts.navigation')
+        
     </aside>
 
     <!-- Content Wrapper. Contains page content -->
     <div class="content-wrapper">
-        @yield('content')
+        
     </div>
     <!-- /.content-wrapper -->
 
@@ -95,7 +95,7 @@
 
 <!-- REQUIRED SCRIPTS -->
 
-@vite('resources/js/app.js')
+
 <!-- AdminLTE App -->
 <script src="{{ asset('js/adminlte.min.js') }}" defer></script>
 
